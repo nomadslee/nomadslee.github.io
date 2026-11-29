@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — 이유현</title>
+<meta name="description" content="모아북, 러닝 리포트, 스트렝스 로그 개인정보처리방침">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="./">홈</a><a href="privacy.html">개인정보처리방침</a></nav>
+
+  <h1>개인정보처리방침</h1>
+  <p class="muted">시행일: 2026년 11월 30일</p>
+
+  <p>이 방침은 이유현(이하 "개발자")이 만든 Android 앱 <strong>모아북</strong>, <strong>러닝 리포트</strong>, <strong>스트렝스 로그</strong>(이하 "앱")에 적용됩니다. 앱은 개발자가 운영하는 서버가 없고, 사용자의 데이터를 개발자에게 보내지 않습니다.</p>
+
+  <h2>1. 수집하지 않는 것</h2>
+  <ul>
+    <li>앱에는 광고, 분석(애널리틱스), 크래시 리포팅 도구가 없습니다.</li>
+    <li>개발자는 사용자의 이름, 이메일, 기록 데이터를 어떤 서버에도 수집·저장하지 않습니다.</li>
+    <li>사용자 데이터를 제3자에게 판매하거나 공유하지 않습니다.</li>
+  </ul>
+
+  <h2>2. 기기에 저장되는 데이터</h2>
+  <ul>
+    <li><strong>모아북</strong>: 읽던 위치, 책갈피, 화면·읽어 주기 설정, 내려받은 소설 DB.</li>
+    <li><strong>러닝 리포트</strong>: 운동 기록(시간·거리·속도·경사도·칼로리·심박수)과 사용자가 고른 사진. 사진의 글자 인식(OCR)은 기기 안에서만 처리됩니다.</li>
+    <li><strong>스트렝스 로그</strong>: 운동 기록(운동 종류·무게·횟수·시간)과 운동 프로그램.</li>
+  </ul>
+  <p>이 데이터는 사용자 기기의 앱 저장소에만 있으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+
+  <h2>3. Google 로그인과 Google 드라이브</h2>
+  <p>Google 로그인은 선택 기능입니다. 로그인하지 않아도 앱의 기본 기능은 동작합니다. 로그인하면 앱은 아래 권한만 요청하고, 데이터는 사용자 기기와 Google 사이에서만 오갑니다(개발자 서버를 거치지 않음).</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>앱</th><th>요청 권한(범위)</th><th>사용 목적</th></tr>
+    <tr>
+      <td>모아북</td>
+      <td>기본 프로필(이름·이메일)<br><code>drive.readonly</code></td>
+      <td>로그인 계정 표시. 사용자의 드라이브와 공유받은 파일에서 소설 DB 파일(<code>moabook_db_v&lt;번호&gt;.zip</code>)을 찾아 내려받기. 그 밖의 파일은 열거나 내려받지 않으며, 드라이브에 쓰거나 지우지 않습니다.</td>
+    </tr>
+    <tr>
+      <td>러닝 리포트</td>
+      <td>기본 프로필(이름·이메일)<br><code>drive.appdata</code></td>
+      <td>로그인 계정 표시. 운동 기록을 Google 드라이브의 앱 전용 숨김 폴더에 백업하고 복원하기.</td>
+    </tr>
+    <tr>
+      <td>스트렝스 로그</td>
+      <td>기본 프로필(이름·이메일)<br><code>drive.appdata</code></td>
+      <td>로그인 계정 표시. 운동 기록을 Google 드라이브의 앱 전용 숨김 폴더에 백업하고 복원하기.</td>
+    </tr>
+  </table>
+  </div>
+
+  <h3>Google API 서비스 사용자 데이터 정책 준수</h3>
+  <p>앱이 Google API로부터 받은 정보의 사용 및 다른 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다. Google 사용자 데이터는 위 표의 기능을 제공하는 데만 쓰며, 광고에 쓰거나 사람이 열람하거나 AI·머신러닝 모델 학습에 쓰지 않습니다.</p>
+
+  <h3>권한 철회와 데이터 삭제</h3>
+  <ul>
+    <li>앱 설정에서 로그아웃할 수 있습니다.</li>
+    <li><a href="https://myaccount.google.com/permissions">Google 계정 → 서드 파티 연결</a>에서 앱의 접근 권한을 언제든 철회할 수 있습니다.</li>
+    <li>러닝 리포트·스트렝스 로그의 드라이브 백업은 Google 드라이브 설정 → 앱 관리에서 해당 앱의 숨겨진 데이터를 삭제할 수 있습니다.</li>
+    <li>기기에 저장된 데이터는 앱 삭제 또는 Android 설정 → 앱 → 저장공간 → 데이터 삭제로 지울 수 있습니다.</li>
+  </ul>
+
+  <h2>4. 기기 권한</h2>
+  <ul>
+    <li><strong>인터넷·네트워크 상태</strong>: Google 로그인, 드라이브 백업·복원, 소설 DB 내려받기(Wi-Fi 확인).</li>
+    <li><strong>사진</strong>(러닝 리포트): 별도 권한 없이 시스템 카메라·사진 선택기로 사용자가 고른 사진만 받습니다. 기기 안에서만 처리합니다.</li>
+    <li><strong>알림·포그라운드 서비스</strong>: 읽어 주기(모아북), 운동 중 타이머(스트렝스 로그) 진행 표시.</li>
+  </ul>
+
+  <h2>5. 아동</h2>
+  <p>앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+  <h2>6. 변경</h2>
+  <p>이 방침이 바뀌면 이 페이지를 갱신하고 시행일을 고칩니다.</p>
+
+  <h2>7. 문의</h2>
+  <p>개발자: 이유현<br>문의: <a href="https://github.com/nomadslee/nomadslee.github.io/issues">GitHub 이슈</a></p>
+
+  <footer>© 2026 이유현</footer>
+</main>
+</body>
+</html>
